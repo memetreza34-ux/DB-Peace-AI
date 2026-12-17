@@ -1,0 +1,58 @@
+const wege=[
+[
+['Der Kollege sagt „Jetzt darf man gar nichts mehr sagen“. Wie reagierst du?',
+['Beim konkreten Spruch bleiben','„Du hast seinen Akzent nachgemacht. Genau das meine ich.“','Du hast eine Grenze gesetzt. Der Kollege wendet sich wieder der Arbeit zu. Frag Jamal später unter vier Augen, was er braucht.'],
+['Jamal vor allen um ein Urteil bitten','„Ich kann selbst sagen, was mich gestört hat.“','Alle warten auf Jamals Antwort. Damit liegt die Verantwortung plötzlich bei ihm. Nimm die Frage zurück und sprich für dich selbst.']],
+['In der Pause schaut Jamal weg. Was machst du mit deinem eigenen Lachen?',
+['Mich ohne Ausrede entschuldigen','„Ich habe mitgelacht. Das war unfair. Es tut mir leid.“','Jamal nickt und geht weiter. Lass ihm Zeit. Beim nächsten Spruch kannst du zeigen, dass du es ernst meinst.'],
+['Erklären, dass ich dazugehören wollte','„Das erklärt mein Lachen, aber es war trotzdem verletzend.“','Jamal sagt, dass er dich jetzt nicht trösten möchte. Er muss deine Unsicherheit nicht auffangen. Übernimm Verantwortung für deinen Anteil.']],
+['Jamal möchte bei der nächsten Schicht Unterstützung. Wie sieht die aus?',
+['Ein unauffälliges Zeichen vereinbaren','„Wenn du mir zunickst, sage ich etwas. Passt das für dich?“','Ihr vereinbart ein Zeichen. Bei der nächsten Bemerkung siehst du es und bittest den Kollegen, aufzuhören.'],
+['Ein Gespräch mit der JAV anbieten','„Soll ich mitkommen oder möchtest du erstmal selbst nachfragen?“','Jamal möchte zuerst wissen, wer von dem Gespräch erfährt. Ihr könnt nach dem Ablauf fragen, ohne gleich Namen zu nennen.']]],
+[
+['Ein Freund fragt, ob er das Foto weiterleiten darf. Wie begrenzt du den Schaden?',
+['Die Weitergabe stoppen und Ben informieren','„Ich habe es weitergeschickt. Das war falsch. Ich habe um Löschung gebeten.“','Dein Freund löscht die Nachricht. Ben weiß jetzt, wo das Bild gelandet ist. Du kannst nicht garantieren, dass keine Kopien existieren.'],
+['Nur meine eigene Nachricht entfernen','„Bitte löscht auch eure Kopien und schickt nichts weiter.“','Ein Freund hatte das Foto bereits gespeichert. Nach dem Löschen deiner Nachricht bleibt seine Kopie erhalten. Bitte ihn ausdrücklich um Löschung.']],
+['Jemand schlägt vor, das Bild zur Warnung noch einmal zu posten.',
+['Das Problem ohne Bild benennen','„Wir können über die Grenze sprechen, ohne das Bild zu zeigen.“','Die Gruppe einigt sich auf eine Regel für Fotos. Frag Ben privat, ob er noch Unterstützung braucht.'],
+['Eine öffentliche Entschuldigung von allen verlangen','„Ben, welche Reaktion wäre dir recht?“','Bens Handy vibriert wieder ununterbrochen. Auch gut gemeinte Aufmerksamkeit kann belasten. Frag ihn zuerst privat.']],
+['Ben möchte den Chat heute nicht mehr lesen. Was bietest du an?',
+['Mit seinem Einverständnis die Admins ansprechen','„Soll ich den Admins sagen, welcher Beitrag weg soll?“','Ben stimmt zu. Du nennst den Zeitpunkt des Beitrags und bittest um Entfernung, ohne das Foto erneut zu versenden.'],
+['Ihm jede weitere Reaktion berichten','„Möchtest du überhaupt ein Update? Du entscheidest, wann.“','Ben schaltet jetzt auch eure Unterhaltung stumm. Gib ihm die Pause, die er sich gewünscht hat.']]],
+[
+['In der nächsten Runde soll Aylin wieder schreiben. Was schlägst du vor?',
+['Die Aufgaben reihum wechseln','„Wer gerade protokolliert hat, übt als Nächstes.“','Die Gruppe probiert den Wechsel aus. Am Ende konnten alle selbst am Prüfstand arbeiten.'],
+['Aylin zur dauerhaften Expertin erklären','„Welche Aufgabe möchtest du als Nächstes üben?“','Aylin möchte auch die anderen Stationen kennenlernen. Selbst eine gut gemeinte feste Rolle kann sie einengen.']],
+['Du bist fertig, die Zeit ist fast um. Wie bekommt Aylin eigene Übungszeit?',
+['Den eigenen Anteil ansprechen','„Ich habe deinen Platz übernommen. Lass uns direkt einen Durchgang für dich klären.“','Die Ausbilderin plant einen zusätzlichen Durchgang ein. Aylin entscheidet, ob sie den Termin wahrnehmen möchte.'],
+['Ihr meine Aufzeichnungen geben','„Meine Notizen kannst du haben. Die Übungszeit holen wir noch nach.“','Aylin kennt jetzt das Ergebnis, konnte den Ablauf aber weiterhin nicht selbst ausprobieren. Sprecht die fehlende Zeit an.']],
+['Die Ausbilderin fragt, wie ihr den Wechsel überprüfen wollt.',
+['Die Stationen gemeinsam abhaken','„Wir schauen zum Schluss, ob jede Person an jeder Station war.“','Beim Abgleich fällt auf, dass zwei Personen noch Übungszeit fehlt. Ihr könnt sie direkt einplanen.'],
+['Aylin mit der Organisation beauftragen','„Ich übernehme heute die Liste. Morgen wechselt auch diese Aufgabe.“','Aylin sitzt wieder mit dem Stift am Rand. Verteilt auch die Verantwortung für faire Aufgaben.']]],
+[
+['Die Polizei ist am Telefon. Eine Person winkt dich näher heran.',
+['Am sicheren Ort bleiben und den Standort beschreiben','„Ich bin am Gleis. Ich nenne Ihnen Bahnhof und Abschnitt.“','Die Leitstelle kann den Ort einordnen. Beantworte ihre Fragen aus sicherer Entfernung und folge den Anweisungen.'],
+['Eine weitere Person aus der Nähe ansprechen','„Bitte weisen Sie die Einsatzkräfte von hier aus ein, wenn das sicher geht.“','Die Person bleibt auf Abstand und zeigt den Einsatzkräften den Weg. Du bleibst für die Leitstelle erreichbar.']],
+['Du hast wieder Abstand. Wer übernimmt jetzt den Notruf?',
+['Selbst aus sicherer Entfernung anrufen','„Hier droht ein Angriff. Ich nenne Ihnen den genauen Standort.“','Die Leitstelle stellt Rückfragen. Bleib außer Reichweite und beschreibe nur, was du tatsächlich beobachtest.'],
+['Jemanden direkt ansprechen und nachfragen','„Sie mit der Tasche, rufen Sie bitte sofort die Polizei. Haben Sie jemanden erreicht?“','Die Person bestätigt den Anruf. Falls niemand reagiert, ruf selbst sofort aus sicherer Entfernung an.']],
+['Der Notruf läuft. Was kannst du aus sicherer Entfernung noch beitragen?',
+['Mir Merkmale und Ablauf merken','„Ich bin hier geblieben und kann beschreiben, was ich gesehen habe.“','Die Polizei trifft ein. Du kannst als Zeugin oder Zeuge helfen, ohne dem Angreifer zu folgen.'],
+['Weitere Umstehende auf Abstand halten','„Bleiben Sie bitte hier hinten. Die Polizei ist verständigt.“','Eine weitere Person bleibt neben dir in Sicherheit. Wenn sich die Lage verändert, kann die Person am Telefon das weitergeben.']]],
+[
+['Die Kollegin fragt „Kann man denn gar keinen Witz mehr machen?“',
+['Beim Ausschluss bleiben','„Mir geht es darum, dass der Platz für alle frei ist.“','Die Diskussion dreht sich wieder um das Verhalten am Tisch. Mina muss ihre Kleidung nicht erklären.'],
+['Eine Diskussion über Religion anfangen','„Wir müssen über niemandes Glauben diskutieren, um Platz zu machen.“','Andere beginnen, über Mina zu sprechen. Bringe das Gespräch zum Verhalten der Gruppe zurück.']],
+['Mina sagt, dass sie heute lieber allein essen möchte.',
+['Ihre Antwort respektieren','„Alles klar. Vielleicht ein anderes Mal.“','Du lässt ihr die Pause. Am anderen Tisch kannst du den Spruch weiterhin ansprechen, ohne von eurem Gespräch zu erzählen.'],
+['Trotzdem bleiben, damit sie sich nicht allein fühlt','„Entschuldige, ich habe deine Antwort übergangen. Ich lasse dir deine Ruhe.“','Mina muss ihre Bitte wiederholen. Gut gemeinte Nähe hilft nur, wenn sie willkommen ist.']],
+['Mina wirkt überrumpelt. Wie nimmst du den Druck aus der Situation?',
+['Die Frage zurücknehmen','„Entschuldige, die Frage war unangebracht. Du musst nichts erklären.“','Die Aufmerksamkeit löst sich von Mina. Gib ihr Raum und erwarte keine sofortige Antwort.'],
+['Jemand anderen für Mina antworten lassen','„Wir reden gerade über Mina hinweg. Lassen wir das.“','Jetzt diskutieren andere, was Mina wohl denkt. Unterbrich das Gespräch und lass Mina selbst entscheiden, ob sie etwas sagen möchte.']]]
+]
+const fragen=[
+'Wie kannst du widersprechen, ohne Jamal zum Sprecher der ganzen Gruppe zu machen?',
+'Wie holst du Unterstützung, ohne dass das Bild noch mehr Menschen erreicht?',
+'Woran merkt ihr am Ende der Schicht, ob wirklich alle üben konnten?',
+'Welche Aufgabe kannst du einer konkreten Person geben, ohne sie zu gefährden?',
+'Wie unterscheidest du ein Angebot von einer Entscheidung über Minas Kopf hinweg?']

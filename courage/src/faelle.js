@@ -35,7 +35,7 @@ const faelle = [
 ['Kantine','Ein Platz ist frei','Mina sitzt allein. Jemand an deinem Tisch sagt „Mit Kopftuch passt sie doch gar nicht zu uns.“ Eine Kollegin schiebt ihre Tasche auf den freien Stuhl.',
 'Mina sitzt in der Kantine, eine Kollegin kommt mit ihrem Tablett.',
 [['„Das Kopftuch ist kein Grund, sie auszuschließen.“','Die Kollegin nimmt die Tasche herunter. Ein Platz ist frei, und Mina kann selbst entscheiden, wo sie sitzen will.'],
-['Mich zu Mina setzen und vorher fragen, ob es passt.','Mina nickt. Ihr kommt über die Berufsschule ins Gespräch. Den Spruch am anderen Tisch kannst du später noch ansprechen.'],
+['Mich zu Mina setzen und vorher fragen, ob es passt.','Mina schaut von ihrem Teller auf. Du wartest auf ihre Antwort. Den Spruch am anderen Tisch kannst du später noch ansprechen.'],
 ['Mina vor allen bitten, ihr Kopftuch zu erklären.','Alle schauen Mina an. Jetzt soll sie sich vor der Gruppe rechtfertigen. Du kannst das Gespräch zurück zum ausgrenzenden Spruch lenken.']],
 '„Ich möchte selbst entscheiden, wann ich über meinen Glauben spreche.“',
 '„Darf ich mich zu dir setzen? Wir können auch einfach zusammen Pause machen.“',

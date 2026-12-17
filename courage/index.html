@@ -611,9 +611,6 @@ p {
   margin-left: auto;
   margin-right: auto;
 }
-.-mt-3 {
-  margin-top: -0.75rem;
-}
 .mb-1 {
   margin-bottom: 0.25rem;
 }
@@ -643,9 +640,6 @@ p {
 }
 .mt-5 {
   margin-top: 1.25rem;
-}
-.mt-7 {
-  margin-top: 1.75rem;
 }
 .block {
   display: block;
@@ -683,6 +677,9 @@ p {
 .max-w-md {
   max-width: 28rem;
 }
+.list-decimal {
+  list-style-type: decimal;
+}
 .grid-cols-2 {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
@@ -701,6 +698,9 @@ p {
 .justify-between {
   justify-content: space-between;
 }
+.gap-10 {
+  gap: 2.5rem;
+}
 .gap-2 {
   gap: 0.5rem;
 }
@@ -710,14 +710,19 @@ p {
 .gap-4 {
   gap: 1rem;
 }
-.gap-6 {
-  gap: 1.5rem;
+.gap-5 {
+  gap: 1.25rem;
 }
 .gap-7 {
   gap: 1.75rem;
 }
-.gap-8 {
-  gap: 2rem;
+.gap-y-3 {
+  row-gap: 0.75rem;
+}
+.space-y-3 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(0.75rem * var(--tw-space-y-reverse));
 }
 .self-start {
   align-self: flex-start;
@@ -802,11 +807,14 @@ p {
 .pl-4 {
   padding-left: 1rem;
 }
-.pl-5 {
-  padding-left: 1.25rem;
+.pl-6 {
+  padding-left: 1.5rem;
 }
 .pt-14 {
   padding-top: 3.5rem;
+}
+.pt-4 {
+  padding-top: 1rem;
 }
 .pt-7 {
   padding-top: 1.75rem;
@@ -821,8 +829,9 @@ p {
   font-size: 1.5rem;
   line-height: 2rem;
 }
-.text-\[1\.55rem\] {
-  font-size: 1.55rem;
+.text-3xl {
+  font-size: 1.875rem;
+  line-height: 2.25rem;
 }
 .text-lg {
   font-size: 1.125rem;
@@ -873,6 +882,9 @@ p {
 .underline {
   text-decoration-line: underline;
 }
+.underline-offset-4 {
+  text-underline-offset: 4px;
+}
 .hover\:bg-ink:hover {
   --tw-bg-opacity: 1;
   background-color: rgb(16 30 55 / var(--tw-bg-opacity, 1));
@@ -893,10 +905,30 @@ p {
   --tw-text-opacity: 1;
   color: rgb(255 255 255 / var(--tw-text-opacity, 1));
 }
+@media not all and (min-width: 768px) {
+
+  .max-md\:hidden {
+    display: none;
+  }
+}
+@media (max-width: 480px) {
+
+  .max-\[480px\]\:w-full {
+    width: 100%;
+  }
+
+  .max-\[480px\]\:text-left {
+    text-align: left;
+  }
+}
 @media (min-width: 640px) {
 
   .sm\:block {
     display: block;
+  }
+
+  .sm\:gap-6 {
+    gap: 1.5rem;
   }
 
   .sm\:text-base {
@@ -906,12 +938,12 @@ p {
 }
 @media (min-width: 768px) {
 
-  .md\:mt-12 {
-    margin-top: 3rem;
-  }
-
   .md\:mt-16 {
     margin-top: 4rem;
+  }
+
+  .md\:mt-8 {
+    margin-top: 2rem;
   }
 
   .md\:grid-cols-2 {
@@ -938,10 +970,6 @@ p {
     padding: 2rem;
   }
 
-  .md\:pt-10 {
-    padding-top: 2.5rem;
-  }
-
   .md\:pt-14 {
     padding-top: 3.5rem;
   }
@@ -951,6 +979,16 @@ p {
     line-height: 2.25rem;
   }
 
+  .md\:text-4xl {
+    font-size: 2.25rem;
+    line-height: 2.5rem;
+  }
+
+  .md\:text-base {
+    font-size: 1rem;
+    line-height: 1.5rem;
+  }
+
   .md\:text-xl {
     font-size: 1.25rem;
     line-height: 1.75rem;
@@ -958,8 +996,8 @@ p {
 }
 @media (min-width: 1024px) {
 
-  .lg\:gap-14 {
-    gap: 3.5rem;
+  .lg\:gap-12 {
+    gap: 3rem;
   }
 }
 @media not all and (min-width: 768px) {
@@ -1015,24 +1053,86 @@ const faelle = [
 ['Kantine','Ein Platz ist frei','Mina sitzt allein. Jemand an deinem Tisch sagt „Mit Kopftuch passt sie doch gar nicht zu uns.“ Eine Kollegin schiebt ihre Tasche auf den freien Stuhl.',
 'Mina sitzt in der Kantine, eine Kollegin kommt mit ihrem Tablett.',
 [['„Das Kopftuch ist kein Grund, sie auszuschließen.“','Die Kollegin nimmt die Tasche herunter. Ein Platz ist frei, und Mina kann selbst entscheiden, wo sie sitzen will.'],
-['Mich zu Mina setzen und vorher fragen, ob es passt.','Mina nickt. Ihr kommt über die Berufsschule ins Gespräch. Den Spruch am anderen Tisch kannst du später noch ansprechen.'],
+['Mich zu Mina setzen und vorher fragen, ob es passt.','Mina schaut von ihrem Teller auf. Du wartest auf ihre Antwort. Den Spruch am anderen Tisch kannst du später noch ansprechen.'],
 ['Mina vor allen bitten, ihr Kopftuch zu erklären.','Alle schauen Mina an. Jetzt soll sie sich vor der Gruppe rechtfertigen. Du kannst das Gespräch zurück zum ausgrenzenden Spruch lenken.']],
 '„Ich möchte selbst entscheiden, wann ich über meinen Glauben spreche.“',
 '„Darf ich mich zu dir setzen? Wir können auch einfach zusammen Pause machen.“',
 'Mina möchte heute in Ruhe essen.','Respektiere das. Du kannst trotzdem in deiner Gruppe sagen, warum der Spruch ausgrenzend war, ohne für Mina zu sprechen.']
 ]
 ;
+const wege=[
+[
+['Der Kollege sagt „Jetzt darf man gar nichts mehr sagen“. Wie reagierst du?',
+['Beim konkreten Spruch bleiben','„Du hast seinen Akzent nachgemacht. Genau das meine ich.“','Du hast eine Grenze gesetzt. Der Kollege wendet sich wieder der Arbeit zu. Frag Jamal später unter vier Augen, was er braucht.'],
+['Jamal vor allen um ein Urteil bitten','„Ich kann selbst sagen, was mich gestört hat.“','Alle warten auf Jamals Antwort. Damit liegt die Verantwortung plötzlich bei ihm. Nimm die Frage zurück und sprich für dich selbst.']],
+['In der Pause schaut Jamal weg. Was machst du mit deinem eigenen Lachen?',
+['Mich ohne Ausrede entschuldigen','„Ich habe mitgelacht. Das war unfair. Es tut mir leid.“','Jamal nickt und geht weiter. Lass ihm Zeit. Beim nächsten Spruch kannst du zeigen, dass du es ernst meinst.'],
+['Erklären, dass ich dazugehören wollte','„Das erklärt mein Lachen, aber es war trotzdem verletzend.“','Jamal sagt, dass er dich jetzt nicht trösten möchte. Er muss deine Unsicherheit nicht auffangen. Übernimm Verantwortung für deinen Anteil.']],
+['Jamal möchte bei der nächsten Schicht Unterstützung. Wie sieht die aus?',
+['Ein unauffälliges Zeichen vereinbaren','„Wenn du mir zunickst, sage ich etwas. Passt das für dich?“','Ihr vereinbart ein Zeichen. Bei der nächsten Bemerkung siehst du es und bittest den Kollegen, aufzuhören.'],
+['Ein Gespräch mit der JAV anbieten','„Soll ich mitkommen oder möchtest du erstmal selbst nachfragen?“','Jamal möchte zuerst wissen, wer von dem Gespräch erfährt. Ihr könnt nach dem Ablauf fragen, ohne gleich Namen zu nennen.']]],
+[
+['Ein Freund fragt, ob er das Foto weiterleiten darf. Wie begrenzt du den Schaden?',
+['Die Weitergabe stoppen und Ben informieren','„Ich habe es weitergeschickt. Das war falsch. Ich habe um Löschung gebeten.“','Dein Freund löscht die Nachricht. Ben weiß jetzt, wo das Bild gelandet ist. Du kannst nicht garantieren, dass keine Kopien existieren.'],
+['Nur meine eigene Nachricht entfernen','„Bitte löscht auch eure Kopien und schickt nichts weiter.“','Ein Freund hatte das Foto bereits gespeichert. Nach dem Löschen deiner Nachricht bleibt seine Kopie erhalten. Bitte ihn ausdrücklich um Löschung.']],
+['Jemand schlägt vor, das Bild zur Warnung noch einmal zu posten.',
+['Das Problem ohne Bild benennen','„Wir können über die Grenze sprechen, ohne das Bild zu zeigen.“','Die Gruppe einigt sich auf eine Regel für Fotos. Frag Ben privat, ob er noch Unterstützung braucht.'],
+['Eine öffentliche Entschuldigung von allen verlangen','„Ben, welche Reaktion wäre dir recht?“','Bens Handy vibriert wieder ununterbrochen. Auch gut gemeinte Aufmerksamkeit kann belasten. Frag ihn zuerst privat.']],
+['Ben möchte den Chat heute nicht mehr lesen. Was bietest du an?',
+['Mit seinem Einverständnis die Admins ansprechen','„Soll ich den Admins sagen, welcher Beitrag weg soll?“','Ben stimmt zu. Du nennst den Zeitpunkt des Beitrags und bittest um Entfernung, ohne das Foto erneut zu versenden.'],
+['Ihm jede weitere Reaktion berichten','„Möchtest du überhaupt ein Update? Du entscheidest, wann.“','Ben schaltet jetzt auch eure Unterhaltung stumm. Gib ihm die Pause, die er sich gewünscht hat.']]],
+[
+['In der nächsten Runde soll Aylin wieder schreiben. Was schlägst du vor?',
+['Die Aufgaben reihum wechseln','„Wer gerade protokolliert hat, übt als Nächstes.“','Die Gruppe probiert den Wechsel aus. Am Ende konnten alle selbst am Prüfstand arbeiten.'],
+['Aylin zur dauerhaften Expertin erklären','„Welche Aufgabe möchtest du als Nächstes üben?“','Aylin möchte auch die anderen Stationen kennenlernen. Selbst eine gut gemeinte feste Rolle kann sie einengen.']],
+['Du bist fertig, die Zeit ist fast um. Wie bekommt Aylin eigene Übungszeit?',
+['Den eigenen Anteil ansprechen','„Ich habe deinen Platz übernommen. Lass uns direkt einen Durchgang für dich klären.“','Die Ausbilderin plant einen zusätzlichen Durchgang ein. Aylin entscheidet, ob sie den Termin wahrnehmen möchte.'],
+['Ihr meine Aufzeichnungen geben','„Meine Notizen kannst du haben. Die Übungszeit holen wir noch nach.“','Aylin kennt jetzt das Ergebnis, konnte den Ablauf aber weiterhin nicht selbst ausprobieren. Sprecht die fehlende Zeit an.']],
+['Die Ausbilderin fragt, wie ihr den Wechsel überprüfen wollt.',
+['Die Stationen gemeinsam abhaken','„Wir schauen zum Schluss, ob jede Person an jeder Station war.“','Beim Abgleich fällt auf, dass zwei Personen noch Übungszeit fehlt. Ihr könnt sie direkt einplanen.'],
+['Aylin mit der Organisation beauftragen','„Ich übernehme heute die Liste. Morgen wechselt auch diese Aufgabe.“','Aylin sitzt wieder mit dem Stift am Rand. Verteilt auch die Verantwortung für faire Aufgaben.']]],
+[
+['Die Polizei ist am Telefon. Eine Person winkt dich näher heran.',
+['Am sicheren Ort bleiben und den Standort beschreiben','„Ich bin am Gleis. Ich nenne Ihnen Bahnhof und Abschnitt.“','Die Leitstelle kann den Ort einordnen. Beantworte ihre Fragen aus sicherer Entfernung und folge den Anweisungen.'],
+['Eine weitere Person aus der Nähe ansprechen','„Bitte weisen Sie die Einsatzkräfte von hier aus ein, wenn das sicher geht.“','Die Person bleibt auf Abstand und zeigt den Einsatzkräften den Weg. Du bleibst für die Leitstelle erreichbar.']],
+['Du hast wieder Abstand. Wer übernimmt jetzt den Notruf?',
+['Selbst aus sicherer Entfernung anrufen','„Hier droht ein Angriff. Ich nenne Ihnen den genauen Standort.“','Die Leitstelle stellt Rückfragen. Bleib außer Reichweite und beschreibe nur, was du tatsächlich beobachtest.'],
+['Jemanden direkt ansprechen und nachfragen','„Sie mit der Tasche, rufen Sie bitte sofort die Polizei. Haben Sie jemanden erreicht?“','Die Person bestätigt den Anruf. Falls niemand reagiert, ruf selbst sofort aus sicherer Entfernung an.']],
+['Der Notruf läuft. Was kannst du aus sicherer Entfernung noch beitragen?',
+['Mir Merkmale und Ablauf merken','„Ich bin hier geblieben und kann beschreiben, was ich gesehen habe.“','Die Polizei trifft ein. Du kannst als Zeugin oder Zeuge helfen, ohne dem Angreifer zu folgen.'],
+['Weitere Umstehende auf Abstand halten','„Bleiben Sie bitte hier hinten. Die Polizei ist verständigt.“','Eine weitere Person bleibt neben dir in Sicherheit. Wenn sich die Lage verändert, kann die Person am Telefon das weitergeben.']]],
+[
+['Die Kollegin fragt „Kann man denn gar keinen Witz mehr machen?“',
+['Beim Ausschluss bleiben','„Mir geht es darum, dass der Platz für alle frei ist.“','Die Diskussion dreht sich wieder um das Verhalten am Tisch. Mina muss ihre Kleidung nicht erklären.'],
+['Eine Diskussion über Religion anfangen','„Wir müssen über niemandes Glauben diskutieren, um Platz zu machen.“','Andere beginnen, über Mina zu sprechen. Bringe das Gespräch zum Verhalten der Gruppe zurück.']],
+['Mina sagt, dass sie heute lieber allein essen möchte.',
+['Ihre Antwort respektieren','„Alles klar. Vielleicht ein anderes Mal.“','Du lässt ihr die Pause. Am anderen Tisch kannst du den Spruch weiterhin ansprechen, ohne von eurem Gespräch zu erzählen.'],
+['Trotzdem bleiben, damit sie sich nicht allein fühlt','„Entschuldige, ich habe deine Antwort übergangen. Ich lasse dir deine Ruhe.“','Mina muss ihre Bitte wiederholen. Gut gemeinte Nähe hilft nur, wenn sie willkommen ist.']],
+['Mina wirkt überrumpelt. Wie nimmst du den Druck aus der Situation?',
+['Die Frage zurücknehmen','„Entschuldige, die Frage war unangebracht. Du musst nichts erklären.“','Die Aufmerksamkeit löst sich von Mina. Gib ihr Raum und erwarte keine sofortige Antwort.'],
+['Jemand anderen für Mina antworten lassen','„Wir reden gerade über Mina hinweg. Lassen wir das.“','Jetzt diskutieren andere, was Mina wohl denkt. Unterbrich das Gespräch und lass Mina selbst entscheiden, ob sie etwas sagen möchte.']]]
+]
+const fragen=[
+'Wie kannst du widersprechen, ohne Jamal zum Sprecher der ganzen Gruppe zu machen?',
+'Wie holst du Unterstützung, ohne dass das Bild noch mehr Menschen erreicht?',
+'Woran merkt ihr am Ende der Schicht, ob wirklich alle üben konnten?',
+'Welche Aufgabe kannst du einer konkreten Person geben, ohne sie zu gefährden?',
+'Wie unterscheidest du ein Angebot von einer Entscheidung über Minas Kopf hinweg?']
+;
 const app=document.querySelector('#app'), done=new Set()
-let current=0, step='home', pick, help=false
+let group=window.liveDemo===true||location.hash==="#runde", second=0, compared=null, current=0, step=window.liveDemo===true?'choose':'home', pick, help=false
 const arrow='<span aria-hidden="true">→</span>'
 const btn=(a,t,c='btn')=>`<button data-a="${a}" class="${c}">${t}</button>`
 const label=t=>`<div class="tag text-signal"><i class="h-[3px] w-7 bg-signal"></i>${t}</div>`
 const photo=i=>`<img class="frame aspect-[3/2]" src="${pics[i]}" alt="${faelle[i][3]}">`
-const nav=()=>`<header class="border-b border-ink/15"><div class="wrap flex items-center justify-between py-5">
-${btn('home','<span class="text-signal italic mr-2 tracking-[-.08em]">DB</span>Courage','brand text-[1.55rem] md:text-3xl')}
-<div class="flex items-center gap-8">${btn('list','Alle Szenen','hidden sm:block font-bold hover:text-signal')}
+const groupBtn=()=>btn('group',group?'Gruppe beenden':'Gruppenmodus','text-sm md:text-base font-bold underline underline-offset-4')
+const nav=()=>`<header class="border-b border-ink/15"><div class="wrap flex flex-wrap gap-y-3 items-center justify-between py-5">
+${btn('home','<span class="text-signal italic mr-2 tracking-[-.08em]">DB</span>Courage','brand text-xl md:text-3xl max-[480px]:w-full max-[480px]:text-left')}
+<div class="flex items-center gap-3 sm:gap-6">${groupBtn()}${btn('list','Alle Szenen','hidden sm:block font-bold hover:text-signal')}
 ${btn('help','<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><path d="M5 5l4 4m6 6 4 4M5 19l4-4m6-6 4-4"/></svg> Hilfe finden','flex items-center gap-2 text-sm sm:text-base font-bold border-2 border-ink hover:bg-ink hover:text-white px-4 py-2 rounded-full')}</div></div></header>`
 function home(){
+if(group)return `<section class="grid md:grid-cols-2 gap-10 mt-10 items-center"><div class="stack">${label('Gruppenmodus · 10 Minuten')}<h1>Eine Szene.<br>Viele Stimmen.</h1><p class="text-xl">Wir spielen erfundene Situationen zu Diskriminierung und Gewalt. Ihr könnt jederzeit aussetzen. Niemand muss persönliche Erlebnisse erzählen.</p><ol class="list-decimal pl-6 text-lg space-y-3"><li>Lest die Szene und überlegt kurz für euch.</li><li>Stimmt freiwillig mit einem, zwei oder drei Fingern ab. Eine Person klickt für die Gruppe.</li><li>Vergleicht zwei Wege. Welchen Satz würdet ihr selbst sagen?</li></ol>${btn('start0','In der Werkstatt starten '+arrow)}</div><div class="stack w-full">${faelle.map(([loc,t],i)=>btn('start'+i,'<span class="text-signal">0'+(i+1)+'</span><span>'+loc+' · '+t+'</span>','row')).join('')}</div></section>`
+
 let next=faelle.findIndex((_,i)=>!done.has(i))
 if(next<0)next=0
 return `<section class="grid md:grid-cols-[.9fr_1.1fr] items-center gap-7 md:gap-10 pt-8 md:pt-14">
@@ -1045,17 +1145,25 @@ return `<section class="grid md:grid-cols-[.9fr_1.1fr] items-center gap-7 md:gap
 <div class="grid grid-cols-2 md:grid-cols-5 gap-4">${faelle.map(([loc,title],i)=>btn('start'+i,`${photo(i)}<span class="tag mt-3 mb-1 text-signal">${done.has(i)?'✓':'0'+(i+1)} / ${loc}</span><strong class="text-lg leading-tight">${title}</strong>`,'text-left self-start hover:text-signal')).join('')}</div></section>`
 }
 function scene(){
-const [loc,title,story,,options,quote,sentence,wish,action]=faelle[current]
-let next=faelle.findIndex((_,i)=>!done.has(i))
-const right=step==='choose'?`<h1>${title}</h1><p class="text-lg">${story}</p><h2 class="text-xl">Was würdest du tun?</h2><div class="grid gap-3 w-full">${options.map(([txt],i)=>btn('pick'+i,'<span class="text-signal">'+ 'ABC'[i]+'</span>'+txt,'row')).join('')}</div>`:
-step==='result'?`<h1>Was jetzt passiert</h1><b>Du hast gewählt</b><p class="-mt-3">${options[pick][0]}</p><p class="text-lg">${options[pick][1]}</p><blockquote class="border-l-4 border-signal pl-5 text-2xl font-bold tracking-tight">${quote}</blockquote>${btn('finish','Was du sagen kannst '+arrow)}${btn('retry','Andere Antwort ausprobieren','underline')}`:
-`<h1>Ein Satz für dich</h1><blockquote class="text-2xl font-bold text-signal">${sentence}</blockquote><p class="text-lg">${wish}</p><p>${action}</p><div class="flex flex-wrap gap-3">${next<0?btn('home','Alle fünf geschafft '+arrow):btn('start'+next,'Nächste Szene '+arrow)}${btn('retry','Noch mal spielen','btn alt')}</div>`
-return `<section class="grid md:grid-cols-2 gap-6 lg:gap-14 mt-7 md:mt-12"><div class="stack">${btn('home','← Alle Szenen','font-bold hover:text-signal')}<div class="w-full max-md:[&_img]:aspect-[2.4]">${photo(current)}</div>${current===3?emergency():''}</div><div class="stack md:pt-10">${label('0'+(current+1)+' / '+loc+' · '+({choose:'Entscheidung',result:'Folge',finish:'Transfer'})[step])}${right}</div></section>`
+const [loc,title,story,,options,quote]=faelle[current]
+const path=wege[current][pick]
+const end=path?.[second+1]
+const stages={choose:'1 / 2 · Deine erste Reaktion',result:'2 / 2 · Was jetzt?',finish:'Rückblick'}
+const choices=(arr,prefix)=>`<div class="grid gap-3 w-full">${arr.map(([txt],i)=>btn(prefix+i,'<span class="text-signal">'+(group?i+1:'ABC'[i])+'</span>'+txt,'row')).join('')}</div>`
+const outcome=(e)=>`<p class="text-lg">${e[2]}</p><div class="bg-white p-5 border-l-4 border-signal w-full"><b class="tag mb-2">Ein Satz für dich</b><blockquote class="text-xl font-bold">${e[1]}</blockquote></div>`
+const next=faelle.findIndex((_,i)=>!done.has(i))
+const right=step==='choose'?`<h1>${title}</h1><p class="text-lg">${story}</p><h2 class="text-xl">${group?'Was würdet ihr tun?':'Was würdest du tun?'}</h2>${choices(options,'pick')}`:
+step==='result'?`<h1 class="text-3xl md:text-4xl">${options[pick][0]}</h1><p class="text-lg">${options[pick][1]}</p><h2 class="text-2xl">${path[0]}</h2>${choices(path.slice(1),'next')}${btn('retry','← Erste Wahl ändern','underline')}`:
+`<h1 class="text-3xl md:text-4xl">${end[0]}</h1>${outcome(end)}
+${compared?`<aside class="stack w-full border-t border-ink/20 pt-4">${label('Vorheriger Weg')}<b>${compared[0]} → ${compared[1][0]}</b><p>${compared[1][2]}</p></aside>`:''}
+<h2 class="text-2xl">${fragen[current]}</h2>
+<div class="flex flex-wrap gap-3">${btn('compare','Anderen Weg vergleichen','btn alt')}${group||next<0?btn('home',group?'Zur Szenenwahl':'Alle fünf geschafft'):btn('start'+next,'Nächste Szene '+arrow)}</div>`
+return `<section class="grid md:grid-cols-[.9fr_1.1fr] gap-5 lg:gap-12 mt-5 md:mt-8"><div class="stack">${btn('home','← Alle Szenen','font-bold hover:text-signal')}<div class="w-full max-md:[&_img]:aspect-[2.4] ${step==='choose'?'':'max-md:hidden'}">${photo(current)}</div>${current===3?emergency():''}${step==='choose'?'':`<div class="stack gap-2">${label('Betroffene Person · fiktive Stimme')}<blockquote class="text-xl font-bold">${quote}</blockquote></div>`}</div><div class="stack ${group?'md:text-xl':''}">${label(loc+' · '+stages[step])}${right}</div></section>`
 }
 function emergency(){return `<a class="btn" href="tel:${polizei}">Akute Gefahr in Deutschland? Polizei ${polizei}</a>`}
 function support(){return `<section class="stack max-w-2xl mx-auto mt-10">${btn('back','← Zurück','font-bold')}${label('Unterstützung')}<h1>Hilfe finden</h1><p>Bring dich zuerst in Sicherheit. Halte Abstand und hol Hilfe, ohne dich selbst zu gefährden.</p>${emergency()}<h2 class="mt-5">Mit jemandem sprechen</h2><p>Du kannst dich an deine Jugend- und Auszubildendenvertretung (JAV) oder den Betriebsrat wenden. Die Kontakte für deinen Standort sind hier noch nicht hinterlegt.</p><blockquote class="border-l-4 border-signal pl-4 text-lg font-bold">„Ich habe etwas erlebt, das mich beschäftigt. Können wir in Ruhe sprechen? Wer erfährt von unserem Gespräch?“</blockquote>${hilfen.map(([t,d,u])=>`<a class="row" href="${u}" target="_blank" rel="noopener noreferrer"><span>${t}<small class="block font-normal">${d}</small></span><span class="ml-auto">↗</span></a>`).join('')}<p>Externe Seiten benötigen Internet. Diese Übung verschickt keine Meldungen.</p></section>`}
 function render(list=false){
-app.innerHTML=nav()+'<main class="wrap" tabindex="-1" style="outline:none">'+(help?support():step==='home'?home():scene())+'</main><footer class="wrap border-t border-ink/15 mt-14 py-7 text-sm text-slate-600">DB Courage · Inoffizielles Azubi-Projekt · Erfundenes Fallbeispiel und KI-Illustrationen · Fortschritt nur bis zum Neuladen</footer>'
+app.innerHTML=nav()+'<main class="wrap" tabindex="-1" style="outline:none">'+(help?support():step==='home'?home():scene())+'</main><footer class="wrap border-t border-ink/15 mt-14 py-7 text-sm text-slate-600">DB Courage · Inoffizielles Azubi-Projekt · Erfundene Fallbeispiele und KI-Illustrationen · Fortschritt nur bis zum Neuladen</footer>'
 const target=document.querySelector(list?'#list':'main')
 target.tabIndex=-1
 target.focus({preventScroll:true})
@@ -1066,12 +1174,14 @@ app.onclick=e=>{
 const a=e.target.closest('button')?.dataset.a
 if(!a)return
 help=a==='help'
+if(a==='group'){group=!group;step='home';compared=null}
 if(a==='home'||a==='list')step='home'
-if(a.startsWith('start')){current=Number(a.slice(5));step='choose'}
+if(a.startsWith('start')){if(done.size===5)done.clear();compared=null;current=Number(a.slice(5));step='choose'}
 if(a==='retry')step='choose'
 if(a.startsWith('pick')){pick=Number(a.slice(4));step='result'}
-if(a==='finish'){done.add(current);step='finish'}
-render(a==='list')
+if(a==='compare'){compared=[faelle[current][4][pick][0],wege[current][pick][second+1]];step='choose'}
+if(a.startsWith('next')){second=Number(a.slice(4));done.add(current);step='finish'}
+render(a==='list'&&!group)
 }
 document.onkeydown=e=>{if(e.key==='Escape'&&help){help=false;render()}}
 render()

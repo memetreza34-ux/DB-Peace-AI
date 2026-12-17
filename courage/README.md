@@ -21,3 +21,9 @@ Der QR-Code im Terminal gilt während der Vorführung. Alle im Netz mit Zugriff 
 ## Bearbeiten
 
 Im Stammverzeichnis npm ci ausführen, dann in courage wechseln. node build.cjs erstellt index.html aus src und img mit Tailwind. node material.cjs erzeugt die Druckvorlagen. In Chrome bei 100 Prozent mit Hintergrundgrafiken, ohne Kopf- und Fußzeilen und ohne Rand ausgeben. Pitch im Querformat 1280 × 720 CSS-Pixel, die anderen Seiten in A4. Die PDF-Dateien bei Änderungen ersetzen.
+
+## Live-Pitch und Gruppenmodus
+
+Live-Pitch.html im Browser öffnen. Auf Folie 2 „Jetzt ausprobieren“ wählen. Zweimal abstimmen, bei Bedarf einen anderen Weg vergleichen, unten über „Zum Pitch“ zu Folie 3 wechseln. Die Übung ist in die Datei eingebettet. Nach jeder App-Änderung zuerst node build.cjs und dann node material.cjs ausführen.
+
+Die App bietet im Menü einen Gruppenmodus. Die Abstimmung erfolgt per Handzeichen. Die App erfasst keine Stimmen. Bei sensiblen Themen kann die Moderation stattdessen selbst zwei Antworten auswählen. Die 30 Ausgänge sind mögliche Verläufe und keine Prognosen.
